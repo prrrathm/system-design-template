@@ -1,0 +1,61 @@
+repo/
+├── apps/
+│ ├── gateway/
+│ │ ├── src/
+│ │ ├── Dockerfile
+│ │ └── package.json
+│ │
+│ ├── user-service/
+│ │ ├── src/
+│ │ ├── Dockerfile
+│ │ └── package.json
+│ │
+│ └── order-service/
+│ ├── src/
+│ ├── Dockerfile
+│ └── package.json
+│
+├── packages/
+│ ├── shared/ # shared utils, types
+│ └── config/ # env loaders, constants
+│
+├── infra/
+│ ├── terraform/
+│ │ ├── main.tf
+│ │ ├── variables.tf
+│ │ ├── outputs.tf
+│ │ └── environments/
+│ │ ├── dev.tfvars
+│ │ ├── staging.tfvars
+│ │ └── prod.tfvars
+│ │
+│ ├── kubernetes/
+│ │ ├── gateway.yaml
+│ │ ├── user-service.yaml
+│ │ ├── order-service.yaml
+│ │ ├── ingress.yaml
+│ │ └── hpa.yaml
+│ │
+│ └── nginx/
+│ └── nginx.conf
+│
+├── configs/
+│ ├── dev.env
+│ ├── staging.env
+│ └── prod.env
+│
+├── scripts/
+│ ├── deploy.sh
+│ └── build.sh
+│
+├── tests/
+│ ├── unit/
+│ ├── integration/
+│ └── e2e/
+│
+├── .github/workflows/
+│ └── ci-cd.yml
+│
+├── docker-compose.yml
+├── package.json
+└── README.md

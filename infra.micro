@@ -1,0 +1,75 @@
+api-gateway/
+├── src/
+│   ├── routes/
+│   ├── middleware/
+│   │   ├── auth.ts
+│   │   ├── rateLimiter.ts
+│   ├── proxy/
+│   │   └── serviceProxy.ts
+│   └── index.ts
+│
+├── config/
+│   ├── dev.env
+│   ├── prod.env
+│
+├── infra/
+│   ├── nginx.conf
+│   ├── k8s.yaml
+│   └── terraform/
+│       └── main.tf
+│
+├── tests/
+│   ├── unit/
+│   └── integration/
+│
+├── Dockerfile
+├── package.json
+└── .github/workflows/ci.yml
+
+
+user-service/
+├── src/
+│   ├── controllers/
+│   ├── services/
+│   ├── models/
+│   ├── routes/
+│   └── index.ts
+│
+├── config/
+│   ├── dev.env
+│   ├── prod.env
+│
+├── infra/
+│   ├── k8s.yaml
+│   └── terraform/
+│
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│
+├── Dockerfile
+├── package.json
+└── .github/workflows/ci.yml
+
+
+infra/
+├── terraform/
+│   ├── modules/
+│   │   ├── networking/
+│   │   ├── compute/
+│   │   ├── load-balancer/
+│   │   └── database/
+│   │
+│   ├── environments/
+│   │   ├── dev/
+│   │   ├── staging/
+│   │   └── prod/
+│   │
+│   └── main.tf
+│
+├── kubernetes/
+│   ├── base/
+│   └── overlays/
+│
+└── scripts/
+    └── deploy-all.sh
